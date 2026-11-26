@@ -50,3 +50,8 @@ footer {
         margin: 15px;;
     }
 }
+
+.card a {
+    color:#000000;
+    font-weight: bold;
+}
