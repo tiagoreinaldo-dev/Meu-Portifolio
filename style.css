@@ -3,73 +3,159 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #808080;
-    color: #030303;
+    background-color: #0b0f19;
+    color: #f1f5f9;
 }
 
 /* Cabeçalhodo topo: fundo preto, nome e menu centralizados */
 
 header {
-    background-color: #000000;
-    color: white;
+    background-color: #111827;
+    color: white 8%;
     padding: 20px;
-    text-align: center;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    boder-bottom: 1px solid #1e293b;
 }
+
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+    color:#ffffff
+}
+
+header h1 span {
+    color:#8b5cf6;
+}
+
+
 
 /* Links do menu de navegaçao */
 
 nav a {
-    color: white;
-    margin: 0 10px;
+    color: #cbd5e1;
+    margin: 0 12px;
     text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8b5cf6;
 }
 
 /* Seçoes:(Sobre, Projeto, Contato): "cartoes" laramjas */ 
 
 section {
-    max-width: 700px;
-    margin: 30px auto;
-    padding: 20px;
-    background-color: white;
-    border-radius: 8px;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
 }
 
-/* Rodape: texto centarlizado */
+section h2 {
+    color: #8b5cf6;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
 
-footer {
-    text-align: center;
-    padding: 10px;
-    color: #666;
+section h3 {
+    color: #60a5fa;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+section p { 
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 16px;
 }
 
 /* Container dos cartoes do projeto: coloca um ao lado do outro */
 
 .cards {
     display: flex;
-    gap: 16px;
+    gap: 20px;
     flex-wrap: wrap;
-}
+    margin-top: 25px;
+} 
+
 /* Cada cartao do projeto */
 
 .card {
     flex: 1 1 250px;
-    background-color: #ffa500;
-    padding: 16px;
-    border-radius: 8px;
+    background-color: #1e293b;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
 }
 
 /* LInk dentro do cartao: cor preta e negrito */
 
 .card a {
-    color:#000000;
+    display: inline-block;
+    margin-top: 15px;
+    color:#a78bfa;
     font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    color: #60a5fa
 }
 
 /* Telas  pequenas (celular): diminui as margens das seçoes */
 
 @media (max-width: 600px) {
-    section {
-        margin: 15px;;
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
     }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 5px;
+    }
+
+    section {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .links-contato {
+        justify-content: center;
+    }
+  
 }
 
+/* Rodape: texto centarlizado */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background-color: #111827;
+    border-top: 1px solid #1e293b;
+}
